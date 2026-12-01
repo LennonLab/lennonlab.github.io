@@ -174,7 +174,7 @@ nav: false
 
 #### Postdocs and Graduate Students
 ---
-*[Henock Mugoovi](https://www.linkedin.com/in/henock-mugoovi-61b019259/)*, MS (Indiana University) <br>
+*[Henock Mugoovi](https://www.linkedin.com/in/henock-mugoovi-61b019259/)*, MS (Eli Lilly) <br>
 
 *[Emma Bueren](https://www.linkedin.com/in/emmabueren/)*, Postdoc (Assistant Professor, University of Wisconsin Oshkosh)<br>
 
@@ -192,7 +192,7 @@ nav: false
 
 *[Pat Wall](https://www.linkedin.com/in/pat-wall-56a082185/)*, MS (Research Asssistant, University of Michigan)<br>
 
-*[Ford Fishman](https://www.linkedin.com/in/ford-fishman-64a698203/)*, MS (Data Analysis Specialist, Brandeis University) <br>
+*[Ford Fishman](https://www.linkedin.com/in/fordfishman/)*, MS (Research Consultant, North Carolina State University) <br>
 
 *[Roy Moger-Reischer](https://www.linkedin.com/in/roy-moger-reischer/)*, Ph.D. (Scientist, Arzeda)<br>
 
