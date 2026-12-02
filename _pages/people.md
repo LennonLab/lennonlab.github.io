@@ -196,7 +196,7 @@ nav: false
 
 *[Roy Moger-Reischer](https://www.linkedin.com/in/roy-moger-reischer/)*, Ph.D. (Scientist, Arzeda)<br>
 
-*[Will Shoemaker](https://wrshoemaker.github.io/)*, Ph.D. (Junior Professor, Institute Of Biology François Jacob)<br>
+*[Will Shoemaker](https://wrshoemaker.github.io/)*, Ph.D. (Junior Professor, Institute of Biology François Jacob)<br>
 
 *[Nathan Wisnoski](https://www.nathanwisnoski.com/)*, Ph.D. (Assistant Professor, Mississippi State University)<br>
 
