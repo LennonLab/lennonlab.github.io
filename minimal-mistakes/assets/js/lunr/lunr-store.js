@@ -36,7 +36,7 @@ var store = [{
         "teaser": "/assets/images/plaques.png"
       },{
         "title": "Publications",
-        "excerpt":"Karakoç C, Shoemaker WR, Lennon JT (2026) Evolutionary bioenergetics of sporulation. Proceedings of the National Academy of Sciences of the United States of America 123: e2524274123 (pdf, PNAS Commentary) Jansson JK, Flamholz AI, Peixoto RS, Salles JF, Lennon JT, Rosado A, Sanders IR, Jacobsen CS, Makhalanyane T, Schadt C, Gilbert...","categories": [],
+        "excerpt":"Lennon JT (2026) Responses of dissolved organic matter to temperature change in the global ocean. arXiv doi.org/10.48550/arXiv.2612.04401 In Press at Trends in Genetics Karakoç C, Shoemaker WR, Lennon JT (2026) Evolutionary bioenergetics of sporulation. Proceedings of the National Academy of Sciences of the United States of America 123: e2524274123 (pdf,...","categories": [],
         "tags": [],
         "url": "/publications/",
         "teaser": "/assets/images/plaques.png"
