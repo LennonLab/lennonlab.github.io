@@ -10,6 +10,9 @@ nav: false
 ---
 
 <!--- pub entry --->
+<u>Lennon JT</u> (2026) Responses of dissolved organic matter to temperature change in the global ocean. *arXiv* [doi.org/10.48550/arXiv.2612.04401](https://arxiv.org/abs/2612.04401) In Press at *Trends in Genetics*
+
+<!--- pub entry --->
 Karakoç C, Shoemaker WR, <u>Lennon JT</u> (2026) Evolutionary bioenergetics of sporulation. 
 *Proceedings of the National Academy of Sciences of the United States of America* 123: e2524274123 ([pdf]({{ site.url }}/assets/publications/Karakoc_etal_2026.pdf), [PNAS Commentary]({{ site.url }}/assets/publications/Kempes_2026.pdf))
 
