@@ -10,7 +10,12 @@ nav: false
 ---
 
 <!--- pub entry --->
-<u>Lennon JT</u> (2026) Responses of dissolved organic matter to temperature change in the global ocean. *arXiv* [doi.org/10.48550/arXiv.2612.04401](https://arxiv.org/abs/2612.04401) In Press at *Trends in Genetics*
+Stein LY, Zhang K, Ning D, Brooke C, Thomas T, Häggblom MX, <u>Lennon JT</u>, Nguyen NK, Gilbert JA, Peixoto RS, Zhou J, Cheng L, Qin W, Yang Y (2027) Microbial solutions for greenhouse gas emissions. *Nature Reviews Microbiology*
+
+
+<!--- pub entry --->
+<u>Lennon JT</u> (2027) Can predation sustain life in the deep biosphere *Trends in Genetics*
+
 
 <!--- pub entry --->
 Karakoç C, Shoemaker WR, <u>Lennon JT</u> (2026) Evolutionary bioenergetics of sporulation. 
@@ -34,6 +39,10 @@ Mueller EA, <u>Lennon JT</u> (2026) Metabolic inequality in microbial communitie
 
 
 <!--- pub entry --->
+Hu A, Cui Y, Bercovici A, Tanentzap AJ, <u>Lennon JT</u>, Lin X, Yang Y, Liu Y, Osterholz H, Dong H, Lu Y, Jiao N, Wang J (2026) Molecular response diversity of dissolved organic matter under ocean warming *Science Bulletin* 71: 5879-5892 ([pdf]({{ site.url }}/assets/publications/Hu_etal_2026.pdf)) 
+
+
+<!--- pub entry --->
 Howard MM, Bolin LG, Bogar GD, Evans SE, <u>Lennon JT</u>, Marquart-Pyatt ST, Lau JA (2026) Microbe-mediated plant acclimation to drought may be rare in agriculture. *bioRxiv* [doi.org/10.64898/2026.04.02.715620 ](https://www.biorxiv.org/content/10.64898/2026.04.02.715620v1) 
 
 
@@ -48,10 +57,6 @@ Nguyen NK, Burckhardt RM, Casadevall A, Bertuzzi S, Sperandio V, Lennon JT (2026
 
 <!--- pub entry --->
 Edlund A, Beattie GA, Salles JF, Gilbert JA, Jansson JK, <u>Lennon JT</u>, Martiny JBH, Sanders IR, Schadt CW, Jacobsen CS, Sullivan M. (2026) Microbial inoculants for soil restoration: a practical framework for risk-governed stewardship. *Sustainable Microbiology*  3: qvag036 ([pdf]({{ site.url }}/assets/publications/Edlund_etal_2026.pdf))
-
-
-<!--- pub entry --->
-Stein LY, Zhang K, Ning D, Brooke C, Thomas T, Häggblom MX, <u>Lennon JT</u>, Nguyen NK, Gilbert JA, Peixoto RS, Zhou J, Cheng L, Qin W, Yang Y (2026) Microbial solutions for greenhouse gas emissions. In review. 
 
 
 <!--- pub entry --->
