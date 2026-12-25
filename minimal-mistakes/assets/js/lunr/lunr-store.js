@@ -36,7 +36,7 @@ var store = [{
         "teaser": "/assets/images/plaques.png"
       },{
         "title": "Publications",
-        "excerpt":"Lennon JT (2026) Responses of dissolved organic matter to temperature change in the global ocean. arXiv doi.org/10.48550/arXiv.2612.04401 In Press at Trends in Genetics Karakoç C, Shoemaker WR, Lennon JT (2026) Evolutionary bioenergetics of sporulation. Proceedings of the National Academy of Sciences of the United States of America 123: e2524274123 (pdf,...","categories": [],
+        "excerpt":"Stein LY, Zhang K, Ning D, Brooke C, Thomas T, Häggblom MX, Lennon JT, Nguyen NK, Gilbert JA, Peixoto RS, Zhou J, Cheng L, Qin W, Yang Y (2027) Microbial solutions for greenhouse gas emissions. Nature Reviews Microbiology Lennon JT (2027) Can predation sustain life in the deep biosphere Trends...","categories": [],
         "tags": [],
         "url": "/publications/",
         "teaser": "/assets/images/plaques.png"
