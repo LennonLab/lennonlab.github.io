@@ -125,19 +125,15 @@ genes. *bioRxiv* [doi.org/10.1101/2024.11.25.625319](https://www.biorxiv.org/con
 
 
 <!--- pub entry --->
-Hu A, Cui Y, Bercovici, Tanentzap AJ, <u>Lennon JT</u>, Lin X, Yang Y, Liu Y, Osterholz H, Dong H, Lu Y, Jiao N, Wang J (2024) Photochemical processes drive thermal responses of dissolved organic matter in the dark ocean. *bioRxiv* [doi.org/10.1101/2024.09.06.611638](https://www.biorxiv.org/content/10.1101/2024.09.06.611638v1.full.pdf)
-
-
-<!--- pub entry --->
 McGill B, Jarzyna M, Diaz R, Barnes C, Diaz FH, Economo, E, French C, Hagen O, James H, Kivlin S, Lahiri, S, <u>Lennon JT</u> Mascarenhas R, Ohyama L, Rabosky DL, Zhu K, Hickerson M, Gillespie R (In Review) A call to develop a coherent discipline of biodiversity science to address global change. 
 
 
 <!--- pub entry --->
-Mueller EA, <u>Lennon JT</u> (2024) Residence time structures microbial communities through niche partitioning. *Ecology Letters* 28: e70093 ([pdf]({{ site.url }}/assets/publications/Mueller_Lennon_2025.pdf))
+Mueller EA, <u>Lennon JT</u> (2025) Residence time structures microbial communities through niche partitioning. *Ecology Letters* 28: e70093 ([pdf]({{ site.url }}/assets/publications/Mueller_Lennon_2025.pdf))
 
 
 <!--- pub entry --->
-Nevermann Henrik D, Gros C, <u>Lennon JT</u> (2024) A game of life with dormancy. *Proceedings of the Royal Society B* 292: 20242543 ([pdf]({{ site.url }}/assets/publications/Nevermann_etal_2025.pdf))
+Nevermann Henrik D, Gros C, <u>Lennon JT</u> (2025) A game of life with dormancy. *Proceedings of the Royal Society B* 292: 20242543 ([pdf]({{ site.url }}/assets/publications/Nevermann_etal_2025.pdf))
 
 
 <!--- pub entry --->
