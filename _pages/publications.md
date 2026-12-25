@@ -153,7 +153,7 @@ Webster KD, <u>Lennon JT</u> (2025) Dormancy in the origin, evolution, and persi
 
 
 <!--- pub entry --->
-Peixoto R, Voolstra CR, Stein LY, Hugenholtz P, Salles JF, Amin SA, Häggblom M, Gregory A, Makhalanyane TP, Wang F, Agbodjato NA, Wang Y, Jiao N, <u>Lennon JT</u>, Ventosa A, Bavoil PM, Miller V, Gilbert JA (2024) Microbiology at the brink: a unified call for action against climate catastrophe. 
+Peixoto R, Voolstra CR, Stein LY, Hugenholtz P, Salles JF, Amin SA, Häggblom M, Gregory A, Makhalanyane TP, Wang F, Agbodjato NA, Wang Y, Jiao N, <u>Lennon JT</u>, Ventosa A, Bavoil PM, Miller V, Gilbert JA (2024) Microbial solutions must be deployed against climate catastrophe.
 
 * *Nature Microbiology* 9: 3084-3085 ([pdf]({{ site.url }}/assets/publications/Peixoto_etal_2024a.pdf)) 
 * *Nature Communications* 15: 9637 ([pdf]({{ site.url }}/assets/publications/Peixoto_etal_2024b.pdf)) 
