@@ -18,7 +18,7 @@ jobs:
       - name: Push to backup repo
         uses: cpina/github-action-push-to-another-repository@v1
         env:
-          API_TOKEN_GITHUB: ${{ secrets.BACKUP_TOKEN }}
+          API_TOKEN_GITHUB: x-access-token:${{ secrets.BACKUP_TOKEN }}
         with:
           source-directory: '.'
           destination-github-username: LennonLab
